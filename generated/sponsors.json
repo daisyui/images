@@ -621,12 +621,7 @@
       "source": "opencollective"
     },
     {
-      "name": "Burak Özdemir",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Peter Utekal",
+      "name": "Ajay Patel",
       "image": true,
       "source": "github"
     },
@@ -636,12 +631,22 @@
       "source": "github"
     },
     {
+      "name": "Peter Utekal",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "Burak Özdemir",
+      "image": true,
+      "source": "github"
+    },
+    {
       "name": "Joff Tiquez",
       "image": true,
       "source": "github"
     },
     {
-      "name": "Zubair Ibn Zamir",
+      "name": "Christophe Anfry",
       "image": true,
       "source": "github"
     },
@@ -651,12 +656,12 @@
       "source": "github"
     },
     {
-      "name": "Ajay Patel",
+      "name": "Zubair Ibn Zamir",
       "image": true,
       "source": "github"
     },
     {
-      "name": "Christophe Anfry",
+      "name": "serverlistdev",
       "image": true,
       "source": "github"
     },
@@ -731,11 +736,6 @@
       "source": "github"
     },
     {
-      "name": "lew",
-      "image": true,
-      "source": "github"
-    },
-    {
       "name": "Alan Mendelevich",
       "image": true,
       "source": "github"
@@ -746,17 +746,7 @@
       "source": "github"
     },
     {
-      "name": "Lachlan Collins",
-      "image": true,
-      "source": "github"
-    },
-    {
       "name": "thanks.dev",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Zane Helton",
       "image": true,
       "source": "github"
     },
@@ -766,12 +756,17 @@
       "source": "github"
     },
     {
+      "name": "Lachlan Collins",
+      "image": true,
+      "source": "github"
+    },
+    {
       "name": "Roman Zabaluev",
       "image": true,
       "source": "github"
     },
     {
-      "name": "Zoran Pesic",
+      "name": "levinit",
       "image": true,
       "source": "github"
     },
@@ -781,12 +776,22 @@
       "source": "github"
     },
     {
+      "name": "Zane Helton",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "lew",
+      "image": true,
+      "source": "github"
+    },
+    {
       "name": "Charles Burgess",
       "image": true,
       "source": "github"
     },
     {
-      "name": "levinit",
+      "name": "Zoran Pesic",
       "image": true,
       "source": "github"
     }

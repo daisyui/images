@@ -621,12 +621,7 @@
       "source": "opencollective"
     },
     {
-      "name": "Ajay Patel",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Andrew K",
+      "name": "Burak Özdemir",
       "image": true,
       "source": "github"
     },
@@ -636,22 +631,12 @@
       "source": "github"
     },
     {
-      "name": "Burak Özdemir",
+      "name": "Andrew K",
       "image": true,
       "source": "github"
     },
     {
-      "name": "Joff Tiquez",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Christophe Anfry",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "The Last Cookie",
+      "name": "Ajay Patel",
       "image": true,
       "source": "github"
     },
@@ -661,7 +646,22 @@
       "source": "github"
     },
     {
+      "name": "The Last Cookie",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "Christophe Anfry",
+      "image": true,
+      "source": "github"
+    },
+    {
       "name": "serverlistdev",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "Joff Tiquez",
       "image": true,
       "source": "github"
     },
@@ -736,12 +736,22 @@
       "source": "github"
     },
     {
+      "name": "Rudolf Bok",
+      "image": true,
+      "source": "github"
+    },
+    {
       "name": "Alan Mendelevich",
       "image": true,
       "source": "github"
     },
     {
       "name": "grim",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "Lachlan Collins",
       "image": true,
       "source": "github"
     },
@@ -756,12 +766,17 @@
       "source": "github"
     },
     {
-      "name": "Lachlan Collins",
+      "name": "Roman Zabaluev",
       "image": true,
       "source": "github"
     },
     {
-      "name": "Roman Zabaluev",
+      "name": "Dmitry Kuzmenko",
+      "image": true,
+      "source": "github"
+    },
+    {
+      "name": "Charles Burgess",
       "image": true,
       "source": "github"
     },
@@ -771,7 +786,7 @@
       "source": "github"
     },
     {
-      "name": "Dmitry Kuzmenko",
+      "name": "Zoran Pesic",
       "image": true,
       "source": "github"
     },
@@ -782,16 +797,6 @@
     },
     {
       "name": "lew",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Charles Burgess",
-      "image": true,
-      "source": "github"
-    },
-    {
-      "name": "Zoran Pesic",
       "image": true,
       "source": "github"
     }
